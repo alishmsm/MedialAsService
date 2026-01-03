@@ -1,8 +1,21 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Media", "Media\Media.csproj", "{57627059-F1B7-42DF-AA23-401266EF8647}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6B721F10-82DA-4EC1-9E61-00C56BA30D3F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57627059-F1B7-42DF-AA23-401266EF8647}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57627059-F1B7-42DF-AA23-401266EF8647}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57627059-F1B7-42DF-AA23-401266EF8647}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57627059-F1B7-42DF-AA23-401266EF8647}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{57627059-F1B7-42DF-AA23-401266EF8647} = {6B721F10-82DA-4EC1-9E61-00C56BA30D3F}
 	EndGlobalSection
 EndGlobal
